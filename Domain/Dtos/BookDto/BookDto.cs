@@ -1,0 +1,11 @@
+namespace Domain.Dtos;
+
+public class BookDto
+{
+    public int Id { get; set; }
+    public string Title { get; set; } = null!;
+    public int PublishedYear { get; set; }
+    public string AuthorName { get; set; } = null!;
+    public List<string> Categories { get; set; } = new();
+    public bool IsAvailable { get; set; }
+}
